@@ -18,21 +18,20 @@ const CommunitySection = () => {
           </div>
 
           <h2 className="mb-6 font-display text-4xl font-bold md:text-5xl lg:text-6xl">
-            <span className="text-gradient-gold">Tycoon Club</span>
+            <span className="text-gradient-gold">The Stable</span>
           </h2>
           <p className="mx-auto mb-10 max-w-2xl font-body text-base leading-relaxed text-muted-foreground">
-            Join the Tycoon Club and unlock exclusive earning opportunities. Members benefit from 
-            static development bonuses, referral rewards for inviting friends and family, 
-            and access to premium race modes. This virtual economy provides multiple avenues 
-            for players to generate lifetime income.
+            CJC Race is built around a community of serious competitors. Join the stable and race
+            alongside players from around the world. Sharpen your strategy, climb the leaderboards,
+            and earn your reputation every Race Day Friday.
           </p>
 
           <div className="mb-12 flex flex-wrap justify-center gap-4">
             <Button variant="hero" size="lg" className="px-10 py-6 text-base">
-              Join Discord
+              Come Meet the Stable
             </Button>
             <Button variant="heroOutline" size="lg" className="px-10 py-6 text-base">
-              Download Game
+              Start Racing Free
             </Button>
           </div>
 

@@ -29,8 +29,8 @@ const features = [
   },
   {
     icon: Swords,
-    title: "Burning & Synthesis",
-    desc: "Upgrade common N and R NFTs using synthesis. Burn lower rarity NFTs and pay CJC coins to generate rarer ones.",
+    title: "Breeding & Synthesis",
+    desc: "Upgrade your horses through synthesis — combine lower rarity horses to unlock rarer, more powerful ones. Your stable, your strategy.",
   },
 ];
 
@@ -46,7 +46,7 @@ const FeaturesSection = () => {
         >
           <span className="text-xl">⭐</span>
           <span className="font-body text-xs tracking-[0.2em] text-primary">
-            EXPLORE
+            MASTER THE GAME
           </span>
         </motion.div>
 

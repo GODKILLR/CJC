@@ -21,13 +21,13 @@ const HeroSection = () => {
             transition={{ duration: 0.8 }}
             className="mb-6 font-display text-5xl font-bold leading-[1.05] md:text-6xl lg:text-8xl"
           >
-            <span className="text-foreground">The Future of</span>
+            <span className="text-foreground">Own a</span>
             <br />
-            <span className="text-gradient-gold">Blockchain</span>
+            <span className="text-gradient-gold">Racehorse.</span>
             <br />
-            <span className="text-foreground">Horse Racing</span>
+            <span className="text-foreground">Race it against</span>
             <br />
-            <span className="text-gradient-gold">is Here!</span>
+            <span className="text-gradient-gold">the world.</span>
           </motion.h1>
 
           <motion.p
@@ -36,8 +36,8 @@ const HeroSection = () => {
             transition={{ delay: 0.4, duration: 0.6 }}
             className="mb-6 max-w-lg font-body text-base leading-relaxed text-muted-foreground md:text-lg"
           >
-            Dominate the racetrack in this electrifying P2E horse racing game!
-            Own NFT racehorses, jockeys & items with unique attributes.
+            A real-time PvP horse racing game where skill decides everything.
+            Master gate timing, stamina management, and whip strategy — then win real rewards.
           </motion.p>
 
           <motion.p
@@ -46,7 +46,7 @@ const HeroSection = () => {
             transition={{ delay: 0.6 }}
             className="mb-6 font-display text-sm font-semibold tracking-wider text-primary"
           >
-            Download now for free!
+            Your first race is free. Your horse is waiting.
           </motion.p>
 
           <motion.div

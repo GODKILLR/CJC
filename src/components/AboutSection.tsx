@@ -33,26 +33,26 @@ const AboutSection = () => {
             transition={{ duration: 0.7 }}
           >
             <h2 className="mb-6 font-display text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">
-              <span className="text-gradient-gold">Play to Earn</span>
+              <span className="text-gradient-gold">Race and Win</span>
               <br />
-              <span className="text-foreground">Racing Game</span>
+              <span className="text-foreground">Real Rewards</span>
             </h2>
             <p className="mb-6 font-body text-base leading-relaxed text-muted-foreground">
-              Climax Jockey Club (CJC Race) is an exhilarating real-time racehorse racing game 
-              designed for both gamers and crypto enthusiasts using blockchain technology and NFTs.
+              Climax Jockey Club (CJC Race) is a real-time PvP horse racing game where you 
+              truly own your horse — and where skill, strategy, and timing decide who wins.
             </p>
             <p className="mb-8 font-body text-base leading-relaxed text-muted-foreground">
-              Players compete with Racehorses, Jockeys, and Items — each possessing unique attributes 
-              and abilities. Winners earn CJC coins, the in-game currency, and valuable props that 
-              enhance gameplay. Races are available 24/7 for players worldwide.
+              Compete with your Racehorse, Jockey, and Items — each with unique attributes 
+              and abilities. Master gate exits, stamina management, and whip strategy. 
+              Winners take home real rewards from every race, available 24/7 worldwide.
             </p>
 
-            {/* NFT type badges */}
+            {/* Ownership badges */}
             <div className="flex flex-wrap gap-4">
               {[
-                { emoji: "🐎", label: "Racehorse NFTs" },
-                { emoji: "🤠", label: "Jockey NFTs" },
-                { emoji: "🧢", label: "Item NFTs" },
+                { emoji: "🐎", label: "Your Racehorse" },
+                { emoji: "🤠", label: "Your Jockey" },
+                { emoji: "🧢", label: "Your Edge" },
               ].map((nft) => (
                 <div
                   key={nft.label}

@@ -41,11 +41,10 @@ const Footer = () => {
               <span className="font-display text-xl font-bold text-gradient-gold">CJC RACE</span>
             </div>
             <p className="mb-4 font-body text-sm leading-relaxed text-muted-foreground">
-              Climax Jockey Club — The ultimate blockchain horse racing experience.
-              Own, race, and earn with NFT racehorses.
+              Own a racehorse. Race it against the world. Win real rewards.
             </p>
             <p className="font-body text-xs text-muted-foreground">
-              Play-to-Earn • Blockchain • NFTs
+              Skill-Based • Real Ownership • Global Competition
             </p>
           </div>
 
@@ -74,7 +73,7 @@ const Footer = () => {
 
         <div className="mt-12 border-t border-border pt-8 text-center">
           <p className="font-body text-xs text-muted-foreground">
-            © 2024 Climax Jockey Club (CJC Race). All rights reserved.
+            © 2026 Climax Jockey Club (CJC Race). All rights reserved.
           </p>
         </div>
       </div>
